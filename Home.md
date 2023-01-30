@@ -5,16 +5,15 @@ Introducing the ProfessorPilot - the ultimate resource for students. This mobile
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead:
-- Project Manager:
-- Development Lead:
-- Architect:
-- Developers:
-- DevOps lead:
-- Test Lead:
-- UX Designer:
-- Risk Management:
-- Requirements Engineer:
+- Project Lead/Scrum Master - Justin
+- Product Owner - Mathieu
+- Architect: Justin, Mathieu, Leo
+- Developers: Justin, Mathieu, Leo
+- DevOps: Justin, Mathieu, Leo
+- Test: Justin, Mathieu, Leo
+- UX/UI Designer: Justin, Mathieu, Leo
+- Risk Management: Justin, Mathieu, Leo
+- Requirements Engineer: Justin, Mathieu, Leo
 
 ## Communications Plan
 
