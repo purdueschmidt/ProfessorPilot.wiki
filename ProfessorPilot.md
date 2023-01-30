@@ -1,5 +1,5 @@
 ## Project Overview
-This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
+Introducing the ProfessorPilot - the ultimate resource for students. This mobile app is designed to help students navigate their course selection by providing valuable insights and information on departments, courses, and professors. Students who have taken the courses can rate their experiences and share tips on how to be successful. The app also includes a question-and-answer forum where students can ask, and answer questions related to their coursework. With the Stevens Course Database, you'll have everything you need to make informed decisions and excel in your studies. 
 
 ## Roles
 
