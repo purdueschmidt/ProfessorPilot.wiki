@@ -29,6 +29,7 @@ Here is a sample view:
 ![sample image](https://github.com/DickKemp/sample/blob/main/Artifacts/sample-image.png)
 
 ## Container view
+[[images/wiki/ProfessorPilot_Arch_Container.png]]
 
 # Non-functional requirements
 Security - Where only authorized users can create/edit reviews/discussions. API security
