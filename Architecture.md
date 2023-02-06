@@ -27,6 +27,7 @@ AWS server - This will be the hosting platform for the database and server appli
 # Solution Design
 
 ## High-level Context view
+[[images/wiki/ProfessorPilot_Arch_Context.png]]
 
 ## Container view
 [[images/wiki/ProfessorPilot_Arch_Container.png]]
