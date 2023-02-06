@@ -1,5 +1,5 @@
 # Overview
-This application with be a web hosted application where the server and database will be hosted on an AWS Server. The server application will utilize c/c++ and a database. The User Interface will be a web based stack. Utilizing a technology like Angular/Django/Flask
+This application with be a web hosted application where the server and database will be hosted on an AWS Server. The User Interface will be a web based stack utilizing the Qt Framework and Qt for Webassembly for cross-platform flexibility. APIs will be designed to communicate between the UI and server application. 
 
 Customer types:
 Students
@@ -15,32 +15,40 @@ IT Maintainers
 # Technology Stack
 
 ## Languages
+Qt for WebAssembly - The UI will utilize the Qt Framework QML using Webassembly.
+C++/Python - The server application will use c++/Python and the Qt Framework. 
 
 ## Tools
 
+
 ## Infrastructure
+AWS server - This will be the hosting platform for the database and server application
 
 # Solution Design
 
-
 ## High-level Context view
-Here is a sample view:
-
-![sample image](https://github.com/DickKemp/sample/blob/main/Artifacts/sample-image.png)
 
 ## Container view
 [[images/wiki/ProfessorPilot_Arch_Container.png]]
 
 # Non-functional requirements
-Security - Where only authorized users can create/edit reviews/discussions. API security
-Privacy- Maintain anonymity with reviews
-compatibily - Access to UI with iOS, Android, Desktop(macOS, Linux, Windows) with Safari, Chrome, Firefox
-Capacity - Able to support 10 users simultaneously
-Usability - A user shall be able to use the features without having to use a user manual  
-Scalability - Have the ability to expand to different universities
-Flexibility - Potentially integrate a central database interfacing multiple universities.
+### Security
+1. Users shall be registered with the system and have access based on their role
+2. APIs shall not be transmitted in plain text 
+### Privacy
+1. Student shall have the ability for anonymity 
+### Compatibility 
+1. UI Shall be compatible with Safari, Chrome, and Firefox, Android and iOS.
+### Capacity
+1. The system shall support 10000 users simultaneously
+### Usability
+1. An average intelligent student shall be able to use the application without using a user guide
+### Flexibility
+1. The system shall be able to integrate into different universities
+2. The system shall have the ability to integrate multiple universities
 
 # Assumptions
-Supporting only Stevens currently
+* Supporting only Stevens currently
+* Supported browsers will be the most current
 
 
