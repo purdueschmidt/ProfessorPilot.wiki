@@ -16,6 +16,7 @@ IT Maintainers
 
 ## Languages
 Qt for WebAssembly - The UI will utilize the Qt Framework QML using Webassembly.
+
 C++/Python - The server application will use c++/Python and the Qt Framework. 
 
 ## Tools
