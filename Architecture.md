@@ -15,7 +15,7 @@ IT Maintainers
 # Technology Stack
 
 ## Languages
-Qt for WebAssembly - The UI will utilize the Qt Framework QML using Webassembly.
+Qt for WebAssembly - The UI will utilize the Qt Framework C++/QML compiling to Webassembly.
 
 C++/Python - The server application will use c++/Python and the Qt Framework. 
 
@@ -24,6 +24,9 @@ C++/Python - The server application will use c++/Python and the Qt Framework.
 
 ## Infrastructure
 AWS server - This will be the hosting platform for the database and server application
+AWS DynamoDB - Managed NoSQL Database
+AWS API Gateway - Create, Publish, and monitor our APIs
+AWS Cognito - Manages Identities and Access Management
 
 # Solution Design
 
