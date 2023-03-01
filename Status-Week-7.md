@@ -15,14 +15,13 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Authentication with Cognito | 🔶 | 90%  |
-| Implementation of CI/CD pipeline Backend | ✅ | 100% |
-| Sign Up / Sign In | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| notify the user when an item is about to expire | ✅ | 100% |
-| Scan barcode  | ✅ | 100% |
-| Add expired item to a list | ✅ | 100% |
-| Estimate the expiration date based on the product category type | ✅ | 100% |
-| ... | ✅ | 100% |
+| Controller and Dynamo connection |  🔶  | 25% |
+| UI and Controller API Gateway connection |  🔶  | 5% |
+| View Reviews | ⛔️ | 0% |
+| Create Reviews | ⛔️ | 0% |
+| UpVote Downvote  | ⛔️ | 0% |
+| Flag Review | ⛔️ | 0% |
+| Discussion Forum | ⛔️ | 0% |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
