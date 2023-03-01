@@ -42,9 +42,9 @@ The team will continue with the development of the API Gateway, making the conne
     
   **Next week:** Connect UI with API Gateway, Setup models in UI backend for review data
 
-* **Leo**: 
+* **Leo**: Working on API Gateway and DynamoDB set up
 
-  **Next week:** 
+  **Next week:** Create and work on controller side to link with API Gateway
 
 * **Mathieu**: Collaborated with Leo on database schema design and suggested JSON format for aws api. 
 
