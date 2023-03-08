@@ -48,7 +48,7 @@ The team will continue with the development of the API Gateway, making the conne
 
 * **Mathieu**: Still working on class structure for database. I wrote methods we need based on access patterns.
 
-  **Next week:**  will write codes for methods created.
+  **Next week:**  will write codes for methods I created and find out how they interact with DynamoDB.
 
 ## Past week team activities:
 
