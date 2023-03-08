@@ -42,9 +42,9 @@ The team will continue with the development of the API Gateway, making the conne
     
   **Next week:** Connect UI with API Gateway, Setup models in UI backend for review data
 
-* **Leo**: 
+* **Leo**: Cognito linking with django server authenticating the tokens, setting up react
 
-  **Next week:** 
+  **Next week:** Be completely done with architecture, auth. Build pages
 
 * **Mathieu**: Still working on class structure for database. I wrote methods we need based on access patterns.
 
