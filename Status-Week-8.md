@@ -46,9 +46,9 @@ The team will continue with the development of the API Gateway, making the conne
 
   **Next week:** 
 
-* **Mathieu**: Collaborated with Leo on database schema design and suggested JSON format for aws api. 
+* **Mathieu**: Still working on class structure for database. I wrote methods we need based on access patterns.
 
-  **Next week:**  Make a server controller skeleton
+  **Next week:**  will write codes for methods created.
 
 ## Past week team activities:
 
