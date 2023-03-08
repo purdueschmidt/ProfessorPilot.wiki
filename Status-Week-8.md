@@ -26,21 +26,20 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-Have some prototypes talking with DynamoDB(Controller), Cogito(UI). 
+Struggling with Django/React knowledge
 
 ## Team Status Summary:
-The team will continue with the development of the API Gateway, making the connection between the UI and the Controller. 
+Trying to figure out how to implement what we need to with limited knowledge in this space.
 
 ## Team Goals for the upcoming week: 
-- UI <-> API gateway integration, API development
-- Database/model decision
+
 
 
 ## Individual Team Member Status:
 
-* **Justin**: Working on setting up the UI, Authentication with Cognito
+* **Justin**: Struggling to understand how to design and implement React Django
     
-  **Next week:** Connect UI with API Gateway, Setup models in UI backend for review data
+  **Next week:** Figure something out
 
 * **Leo**: Cognito linking with django server authenticating the tokens, setting up react
 
@@ -54,7 +53,7 @@ The team will continue with the development of the API Gateway, making the conne
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 02/24/2023 02/28/2023
+* Working group meeting (ALL) 03/03/2023 03/07/2023
 
 ## Team Project Decisions:
 * AWS C++ SDK can not be linked to Qt for Webassembly due to epoll in the SDK which is not supported in Webassembly and unable to compile the SDK without it. Therefore, the UI will utilize Django Python. No decision on frontend of UI such as Pyscript or React/JS
