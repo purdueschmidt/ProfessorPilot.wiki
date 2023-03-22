@@ -1,6 +1,6 @@
 # Project ProfessorPilot Status Update
 ## Sprint 2
-## Date:  2022-03-01 - 2022-03-07
+## Date:  2022-03-14 - 2022-03-21
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -16,23 +16,25 @@
 |:--|:--|:-- |
 | Authentication with Cognito | 🔶 | 90%  |
 | Controller and Dynamo connection |  🔶  | 25% |
-| UI and Controller API Gateway connection |  🔶  | 5% |
-| View Reviews | ⛔️ | 0% |
-| Create Reviews | ⛔️ | 0% |
+| UI and Controller API Gateway connection |  ✅  | 100% |
+| View Reviews | 🔶 | 25% |
+| Create Reviews | 🔶 | 25% |
 | UpVote Downvote  | ⛔️ | 0% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
 
 
-## Current Project Status Summary:   GREEN / AMBER / RED
+## Current Project Status Summary:   AMBER
 
-Struggling with Django/React knowledge
+Group has made massive strides over spring break to complete authentication. Settling into our own.
 
 ## Team Status Summary:
-Trying to figure out how to implement what we need to with limited knowledge in this space.
+
+The group has been able to finally overcome a hurdle in our way with the assistance of the professor. 
 
 ## Team Goals for the upcoming week: 
 
+We are now looking forward to build upon our current work and build the front-end. More specifically, we want to finish creating our components and page functionality to support data injection. 
 
 
 ## Individual Team Member Status:
@@ -41,9 +43,9 @@ Trying to figure out how to implement what we need to with limited knowledge in 
     
   **Next week:** Figure something out
 
-* **Leo**: Cognito linking with django server authenticating the tokens, setting up react
+* **Leo**: Finishing logic for database api/routing in Flask (writing the functions that will GET and POST to the db per route). 
 
-  **Next week:** Be completely done with architecture, auth. Build pages
+  **Next week:** Continuing down the data path, will be taking the data from the backend and feeding it to the React components. Hope to also style the front end ui.
 
 * **Mathieu**: Completed class structure for course and professor reviews. Moreover, I added methods which help perform create,read, delete and update reviews
 
@@ -52,10 +54,10 @@ Trying to figure out how to implement what we need to with limited knowledge in 
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 03/03/2023 03/07/2023
+* Working group meeting (ALL) 03/14/2023 03/21/2023
 
 ## Team Project Decisions:
-* AWS C++ SDK can not be linked to Qt for Webassembly due to epoll in the SDK which is not supported in Webassembly and unable to compile the SDK without it. Therefore, the UI will utilize Django Python. No decision on frontend of UI such as Pyscript or React/JS
+* Have settled on auth0 with the help of the professor and have very quickly been able to implement it into our project. 
 
 ## Other Comments:
 No other comments
