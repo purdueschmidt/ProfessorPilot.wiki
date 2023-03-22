@@ -45,10 +45,9 @@ Trying to figure out how to implement what we need to with limited knowledge in 
 
   **Next week:** Be completely done with architecture, auth. Build pages
 
-* **Mathieu**: Still working on class structure for database. I wrote methods we need based on access patterns.
+* **Mathieu**: Completed class structure for course and professor reviews. Moreover, I added methods which help perform create,read, delete and update reviews
 
-  **Next week:**  will write codes for methods I created and find out how they interact with DynamoDB.
-
+  **Next week:**  I will work on remaining database operations like getting overall review rating, total upvotes and flagged reviews.
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
