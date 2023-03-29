@@ -43,9 +43,9 @@
 
   **Next week:** 
 
-* **Mathieu**: 
+* **Mathieu**: Edited course and professor reviews table.
 
-  **Next week:**  
+  **Next week:** Will work on back-end unit testing.  Moreover, I will create methods to facilitate UI controller's operations for creating reviews.
 
 Description of activities in the past week and who was involved
 
