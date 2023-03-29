@@ -40,7 +40,7 @@ Finalize desired inputs for review forms for both course and professor, create t
     
   **Next week:** Continue on developing testing and start on API documentation
 
-* **Leo**: Since establishing a route to submit a course review to our database, I have since been working my way back to present the information submitted previously in a list of reviews. Ive been designing the UI card component and been able to successful GET/fetch the 25 most recent reviews.
+* **Leo**: Since establishing a route to submit a course review to our database, I have since been working my way back to present the information submitted previously in a list of reviews. Ive been designing the UI card component and been able to successful GET/fetch the 25 most recent reviews. Have begun implementing material-UI library for designing components - works well.
 
   **Next week: Need to work on finalizing the course review form and the card stylistically and then implement the same principles into doing the same for Professors. Will work with Mathieu on the database side to create tables for static lists of professors and courses.
 
@@ -53,6 +53,7 @@ Description of activities in the past week and who was involved
 * Working group meeting (ALL) 03/24/23 03/28/23
 
 ## Team Project Decisions:
+Have begun implementing material-UI library for designing components - works well.
 
 ## Other Comments:
-
+Optimistic about our progress going forward and feeling a bit more reassured. Hope to give the best product possible. -Leo
