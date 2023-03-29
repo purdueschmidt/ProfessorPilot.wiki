@@ -15,8 +15,8 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Authentication with Auth0 | ✅ | 100%  |
-| View Reviews | 🔶 | 33% |
-| Create Reviews | 🔶 | 33% |
+| View Reviews | 🔶 | 50% |
+| Create Reviews | 🔶 | 75% |
 | UpVote Downvote  | ⛔️ | 0% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
@@ -27,11 +27,12 @@
 
 ## Team Status Summary:
 
+Making a lot of progress and have developed a pipeline for posting a review and retrieving reviews in the browser. The team has also begun setting up methods of testing our functions and documenting our API.  
 
 
 ## Team Goals for the upcoming week: 
 
-
+Finalize desired inputs for review forms for both course and professor, create tables and pages to display both courses and professors. Therefore have view and create reviews at 100%. Continue creating new tests for the functions we have created so far and make sure they pass. Style as time permits.
 
 ## Individual Team Member Status:
 
@@ -39,9 +40,9 @@
     
   **Next week:** Continue on developing testing and start on API documentation
 
-* **Leo**: 
+* **Leo**: Since establishing a route to submit a course review to our database, I have since been working my way back to present the information submitted previously in a list of reviews. Ive been designing the UI card component and been able to successful GET/fetch the 25 most recent reviews.
 
-  **Next week:** 
+  **Next week: Need to work on finalizing the course review form and the card stylistically and then implement the same principles into doing the same for Professors. Will work with Mathieu on the database side to create tables for static lists of professors and courses.
 
 * **Mathieu**: Edited course and professor reviews table.
 
