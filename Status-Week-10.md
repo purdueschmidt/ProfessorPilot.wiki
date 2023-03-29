@@ -20,7 +20,7 @@
 | UpVote Downvote  | ⛔️ | 0% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
-| Testing | ⛔️ | 5% |
+| Testing | 🔶 | 5% |
 
 ## Current Project Status Summary:   AMBER
 
