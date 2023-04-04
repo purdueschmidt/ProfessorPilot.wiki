@@ -44,9 +44,9 @@ Wrap up Professor/course reviews view and create. Continue to add tests, figure 
 
   **Next week:
 
-* **Mathieu**:
+* **Mathieu**: Collaborated with Leo in creating back-end functions for reviews. 
 
-  **Next week:**
+  **Next week:** Create functions for remaining features and probably do some testing .
 
 Description of activities in the past week and who was involved
 
