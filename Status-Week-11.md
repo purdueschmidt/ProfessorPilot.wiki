@@ -15,8 +15,8 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Authentication with Auth0 | ✅ | 100%  |
-| View Reviews | 🔶 | 75% |
-| Create Reviews | 🔶 | 90% |
+| View Reviews | 🔶 | 100% |
+| Create Reviews | 🔶 | 100% |
 | UpVote Downvote  | ⛔️ | 0% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
@@ -40,9 +40,9 @@ Wrap up Professor/course reviews view and create. Continue to add tests, figure 
     
   **Next week:** API Documentation, Hosting and add more testing
 
-* **Leo**: 
+* **Leo**: Finished creating/implementing component logic to create course & professor reviews, view the most recent course & professor reviews, view all courses and professors, and view all specific course/reviews. So now the user can freely navigate through pages and fetch. Collaborated with Mathieu to implement server api routing for the aforementioned features in react.
 
-  **Next week:
+  **Next week: Will have to implement some additional features to the review form such as upvotes and comments. Need to overhaul the styling of the UI now that I have the foundation logic for react. Work alongside mathieu to link components from flask to reac.
 
 * **Mathieu**: Collaborated with Leo in creating back-end functions for reviews. 
 
@@ -56,4 +56,4 @@ Description of activities in the past week and who was involved
 
 
 ## Other Comments:
-
+going smooth
