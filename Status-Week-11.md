@@ -15,8 +15,8 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Authentication with Auth0 | ✅ | 100%  |
-| View Reviews | 🔶 | 100% |
-| Create Reviews | 🔶 | 100% |
+| View Reviews | ✅ | 100% |
+| Create Reviews | ✅ | 100% |
 | UpVote Downvote  | ⛔️ | 0% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
