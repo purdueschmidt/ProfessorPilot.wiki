@@ -27,12 +27,12 @@
 
 ## Team Status Summary:
 
-Switched to MongoDb, was a fairly quick transition. Continuing on developing the course and professor reviews backend and frontend. Figured out Mocking with pytest and some tesability issues.
+Switched to MongoDb, was a fairly quick transition. Continuing on developing the course and professor reviews backend and frontend. Figured out Mocking with pytest and some tesability issues. Need to expand upon current features and also clean up our workspaces and git control now that we have reached a good checkpoint.
 
 
 ## Team Goals for the upcoming week: 
 
-Wrap up Professor/course reviews view and create. Continue to add tests, figure out hosting solution and start adding a thumbs up/down functionality
+Add to Professor/course reviews view and create logic and styling. Continue to add tests, figure out hosting solution and start adding a thumbs up/down functionality, search bars and comments. 
 
 ## Individual Team Member Status:
 
