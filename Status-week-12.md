@@ -18,7 +18,8 @@
 | View Reviews | ✅ | 100% |
 | Create Reviews | ✅ | 100% |
 | Search reviews  | 🔶 | 75% |
-| Search courses/professors | 🔶 | 75% |
+| Search courses/professors | ⛔️ | 10% |
+| Course/Professor averaged ratings | ⛔️ | 0% |
 | UpVote Downvote  | 🔶 | 75% |
 | User comments  | 🔶 | 45% |
 | Flag Review | ⛔️ | 0% |
