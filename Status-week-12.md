@@ -17,7 +17,10 @@
 | Authentication with Auth0 | ✅ | 100%  |
 | View Reviews | ✅ | 100% |
 | Create Reviews | ✅ | 100% |
-| UpVote Downvote  | ⛔️ | 75% |
+| Search reviews  | 🔶 | 75% |
+| Search courses/professors | 🔶 | 75% |
+| UpVote Downvote  | 🔶 | 75% |
+| User comments  | 🔶 | 45% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
 | Testing | 🔶 | 10% |
@@ -40,8 +43,8 @@
     
   **Next week:** 
 
-* **Leo**: 
-  **Next week: 
+* **Leo**: I have been working to implement the following features: ↑↓ votes for reviews, users commenting on other user's reviews. The ↑↓ votes component has been added to the reviews, but I need to make sure each user can only perform that action once so they cant inflate the stats. Also have been creating the logic to allow a user who is logged in to leave a comment.
+  **Next week: I will need to completely finish implementation of the two prior features this upcoming week. I also want to show averaged out ratings/attributes for each course in list of each course/professor in their respective pages. The following week, I want to go back and neaten up all the components and code for deployment and add more custom styling if time permits. I have been mainly focusing on the logic of the components and their functions over the styling up until now, but the overall design and layout has been a big factor despite this. Also will need to help the rest of the team out with testing/deployment/documentation.
 
 * **Mathieu**: 
 
