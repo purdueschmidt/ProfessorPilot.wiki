@@ -24,7 +24,7 @@
 | User comments  | 🔶 | 45% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
-| Testing | 🔶 | 35% |
+| Testing | 🔶 | 45% |
 
 ## Current Project Status Summary:   AMBER
 
