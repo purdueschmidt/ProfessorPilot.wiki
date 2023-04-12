@@ -49,7 +49,7 @@
   **Next week: I will need to completely finish implementation of the two prior features this upcoming week. I also want to show averaged out ratings/attributes for each course in list of each course/professor in their respective pages. The following week, I want to go back and neaten up all the components and code for deployment and add more custom styling if time permits. I have been mainly focusing on the logic of the components and their functions over the styling up until now, but the overall design and layout has been a big factor despite this. Also will need to help the rest of the team out with testing/deployment/documentation.
 
 * **Mathieu**: I have been working on backend testing. I have written unit tests for all functions that are currently on the main branch.
-**Next week:** By the end of this week, I will test recently added functions namely those used to search courses/professors, UpVote/Downvote reviews and comment reviews.
+* **Next week:** By the end of this week, I will test recently added functions namely those used to search courses/professors, UpVote/Downvote reviews and comment reviews.
 
 
 Description of activities in the past week and who was involved
