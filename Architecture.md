@@ -1,5 +1,5 @@
 # Overview
-This application with be a web hosted application where the server and database will be hosted on an AWS Server. The User Interface will be a web based stack utilizing the Qt Framework and Qt for Webassembly for cross-platform flexibility. APIs will be designed to communicate between the UI and server application. 
+This application with be a web hosted application where the server will be hosted. The User Interface will be a web based stack utilizing React for cross-platform flexibility. APIs will be designed to communicate between the UI and server application. 
 
 Customer types:
 Students
@@ -15,18 +15,17 @@ IT Maintainers
 # Technology Stack
 
 ## Languages
-Qt for WebAssembly - The UI will utilize the Qt Framework C++/QML compiling to Webassembly.
+React - The UI will utilize React and served statically
 
-C++/Python - The server application will use c++/Python and the Qt Framework. 
+Flask Python - The server application will use Flask
 
 ## Tools
 
 
 ## Infrastructure
-AWS server - This will be the hosting platform for the database and server application
-AWS DynamoDB - Managed NoSQL Database
-AWS API Gateway - Create, Publish, and monitor our APIs
-AWS Cognito - Manages Identities and Access Management
+Heroku - This will be the hosting platform for the application
+MongoDB Atlas- Managed NoSQL Database
+Auth0 - Manages Identities and Access Management
 
 # Solution Design
 
