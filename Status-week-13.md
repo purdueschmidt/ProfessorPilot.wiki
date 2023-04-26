@@ -39,7 +39,7 @@ Got the application deployed to Heroku with github commit, CircleCI connection. 
 * **Justin**: 
     Worked on deployment to Heroku, connected github, circleCI and Heroku Deployment connected. Fixing some issues caused by some restructuring and deployment.
     
-* **Leo**: 
+* **Leo**: Worked on restyling due to MUI issues with the production build, completed up/down votes, comments
  
 * **Mathieu**: Created tests for remaining functions in the back-end.
 
