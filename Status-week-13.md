@@ -24,7 +24,7 @@
 | User comments  | ✅ | 100% |
 | Flag Review | ⛔️ | 0% |
 | Discussion Forum | ⛔️ | 0% |
-| Testing | 🔶 | 75% |
+| Testing | 🔶 | 100% |
 
 ## Current Project Status Summary:   AMBER
 
@@ -41,7 +41,7 @@ Got the application deployed to Heroku with github commit, CircleCI connection. 
     
 * **Leo**: 
  
-* **Mathieu**:
+* **Mathieu**: Created tests for remaining functions in the back-end.
 
 
 Description of activities in the past week and who was involved
